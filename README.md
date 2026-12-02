@@ -1,5 +1,9 @@
 # Tiny Checkers v3
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/asfasfafsaf/tiny-checkers-makefun/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/asfasfafsaf/tiny-checkers-makefun/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A checkers engine in 4 KB of Python for the make.fun "tiny-checkers-01"
 bounty. `main.py` is the whole engine (Python 3.13, standard library only);
 it plays through the env at `MAKEFUN_ENV_URL` and is fully deterministic:
@@ -25,3 +29,6 @@ from the start position matches the reference counts exactly (depths 1-6:
 MIT licensed (see LICENSE). The readable source (`source.py`, kept beside
 the submission transcripts) is packed into `main.py` with the competition
 kit's own `compress` command.
+
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=clever-gecko-80-3515&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
