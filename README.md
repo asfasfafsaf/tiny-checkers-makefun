@@ -17,14 +17,17 @@ Design:
   history move ordering, capture-only quiescence, late move reductions,
   single-reply extensions, and aspiration windows at the root, under a hard
   per-move node cap scaled by piece count.
-- Evaluation: material (man 127, king 282) scaled up as pieces come off,
+- Evaluation: material (man 147, king 271) scaled up as pieces come off,
   piece-square tables, back-rank guard, mobility, tempo, king-endgame
-  mop-up, and draw management around the 40-ply no-capture rule.
+  mop-up, king-center bonus, and ev-based draw contempt (draws scored
+  -25/-18/+18/+25 by static-eval advantage) around the 40-ply
+  no-capture rule.
 
-Local practice trial-0: Elo 1297 / 1387 (6W / 12D / 6L and 6W / 14D / 4L),
-229.6s / 258.0s thinking of the 360s trial clock, no illegal moves. Perft
-from the start position matches the reference counts exactly (depths 1-6:
-7 / 49 / 302 / 1469 / 7361 / 36768).
+Local practice trial-0: Elo 1365 / 1424 (5W / 15D / 4L and 7W / 9D / 8L),
+301.6s / 298.1s thinking of the 360s trial clock, no illegal moves.
+Head-to-head vs the Texel entry on 100 paired-opening games: 28W / 63D /
+9L (59.5%). Perft from the start position matches the reference counts
+exactly (depths 1-6: 7 / 49 / 302 / 1469 / 7361 / 36768).
 
 MIT licensed (see LICENSE). The readable source (`source.py`, kept beside
 the submission transcripts) is packed into `main.py` with the competition
